@@ -29,4 +29,4 @@ chmod a+x linuxdeployqt-continuous-x86_64.AppImage
 # Result is ./RedTimer-x86_64.AppImage 
 ```
 
-Note that some fine-tuning may be needed, such as properly copying icons and other resources into the AppImage manually.
+Note that some fine-tuning may be needed, such as properly copying icons and other resources into the AppDir manually.
