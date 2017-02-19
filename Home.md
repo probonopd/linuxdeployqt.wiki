@@ -28,3 +28,5 @@ chmod a+x linuxdeployqt-continuous-x86_64.AppImage
 ./linuxdeployqt-continuous-x86_64.AppImage appdir/usr/bin/redtimer -qmldir=gui/ -appimage
 # Result is ./RedTimer-x86_64.AppImage 
 ```
+
+Note that some fine-tuning may be needed, such as properly copying icons and other resources into the AppImage manually.
