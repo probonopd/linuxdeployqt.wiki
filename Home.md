@@ -4,7 +4,7 @@
 
 ## Examples
 
-Some examples on how to bundle real-world Qt-based applications from GitHub using `linuxdeployqt`. Note that many projects do this as part of their continuous build pipeline, e.g., on each push to GitHub, using [Travis CI](https://travis-ci.org/).
+Some examples on how to bundle real-world Qt 5 based applications from GitHub using `linuxdeployqt`. Note that many projects do this as part of their continuous build pipeline, e.g., on each push to GitHub, using [Travis CI](https://travis-ci.org/).
 
 ### LibrePCB
 
