@@ -16,6 +16,8 @@ The important think to take here, is that `linuxdeployqt` doesn't generate the A
 It is only used to assess the dynamic libraries needed to packaged.
 Then `appimagetool` is used to create the image after AppRun is replaced with the wrapper script.
 
+(based on https://github.com/probonopd/linuxdeployqt/issues/135#issuecomment-310170286)
+
 # Example wrapper in Bash
 
 This could be in any scripting language your target platform supports, or a complete binary program.
