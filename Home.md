@@ -1,4 +1,4 @@
-# Welcome to the linuxdeployqt wiki!
+# Welcome to the linuxdeployqt wiki
 
 `linuxdeployqt` makes Linux applications self-contained by copying in the Qt libraries and plugins that the application uses. If you find bugs, please report them to [GitHub Issues](https://github.com/probonopd/linuxdeployqt/issues) or, even better, send a [Pull Request](https://github.com/probonopd/linuxdeployqt/pulls).
 
