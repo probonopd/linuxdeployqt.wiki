@@ -1,4 +1,4 @@
-:heart: **linuxdeployqt -- Software packaging for Linux made simple!** :heart:
+**linuxdeployqt -- Software packaging for Linux made simple!** :heart:
 
 Linuxdeployqt is the one-in-all solution for packaging application. If it doesn't do the job, we consider it a bug of the software. Please [open an issue](https://github.com/probonopd/linuxdeployqt/issues/new) and suggest your idaes!
 
