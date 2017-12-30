@@ -4,14 +4,13 @@
 
 ## Examples
 
-Some examples on how to bundle real-world Qt 5 based applications from GitHub using `linuxdeployqt`. Note that many projects do this as part of their continuous build pipeline, e.g., on each push to GitHub, using [Travis CI](https://travis-ci.org/).
+Some examples on how to bundle real-world Qt 5 based applications from GitHub using `linuxdeployqt`. Note that many projects do this as part of their continuous build pipeline, e.g., on each push to GitHub, using [Travis CI](https://travis-ci.org/). For those, see the examples given in [README.md](https://github.com/probonopd/linuxdeployqt/blob/master/README.md).
 
 ### LibrePCB
 
 ```
 # Compile LibrePCB as usual
 git clone --recursive https://github.com/LibrePCB/LibrePCB.git && cd LibrePCB
-export PATH=/tmp/.mount_QtCreator-5.8.0-x86_64/5.8/gcc_64/bin/:$PATH
 qmake -r ../librepcb.pro
 sudo apt-get install libglu1-mesa-dev openssl zlib1g zlib1g-dev
 make -j 8
