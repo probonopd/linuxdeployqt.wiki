@@ -63,3 +63,9 @@ chmod a+x linuxdeployqt-continuous-x86_64.AppImage
 ```
 
 Note that some fine-tuning may be needed, such as properly copying icons and other resources into the AppDir manually. Also note that no wrapper script, no `LD_LIBRARY_PATH`, and no `qt.conf` file are used.
+
+### QML application
+
+Minimal Qt deployment test application for Linux, Windows and macOS.
+
+https://github.com/patrickelectric/mini-qml
